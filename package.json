@@ -1,0 +1,35 @@
+{
+  "name": "scimagine",
+  "version": "0.1.0",
+  "private": false,
+  "description": "Scimagine — Open-source scientific illustration gallery and browser vector studio powered by permissive biological, chemical, and scholarly SVG libraries.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "sync:bioicons": "node scripts/sync-bioicons.mjs",
+    "sync:packs": "node scripts/sync-packs.mjs"
+  },
+  "dependencies": {
+    "fabric": "^7.4.0",
+    "lucide-react": "^1.87.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "jsdom": "^29.0.0",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^5.9.3",
+    "vitest": "^5.1.2"
+  }
+}
